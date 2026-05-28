@@ -1,0 +1,6 @@
+streamlit
+langchain-groq
+langchain-core
+python-dotenv
+reportlab
+audio-recorder-streamlit
